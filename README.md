@@ -20,9 +20,9 @@
 
 <!-- SOCIAL BADGES -->
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge\&logo=vercel\&logoColor=2DD4BF)](https://data-analytics-portfolio-gamma.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge\&logo=linkedin\&logoColor=2DD4BF)](https://linkedin.com/in/ayush-srivastava-26a5b525b)
-[![Gmail](https://img.shields.io/badge/Gmail-161b22?style=for-the-badge\&logo=gmail\&logoColor=2DD4BF)](mailto:ayush.srivastava20704@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=2DD4BF)](https://data-analytics-portfolio-gamma.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=2DD4BF)](https://linkedin.com/in/ayush-srivastava-26a5b525b)
+[![Gmail](https://img.shields.io/badge/Gmail-161b22?style=for-the-badge&logo=gmail&logoColor=2DD4BF)](mailto:ayush.srivastava20704@gmail.com)
 
 </div>
 
@@ -35,7 +35,7 @@
 ```yaml
 name: Ayush Srivastava
 location: Bengaluru, India
-education: Computer Science & Engineering
+education: B.E. Computer Science & Engineering (Data Science), 2026
 role: Data Analyst
 focus:
   - Business Intelligence
@@ -53,13 +53,13 @@ approach: problem-first, data-driven, business-focused
 
 ### `> about`
 
-I combine engineering logic with data storytelling to turn messy datasets into clear business decisions.
+I turn messy datasets into clear business decisions, and I check every number before anyone relies on it.
 
-My focus is not just on producing reports or writing queries. I enjoy understanding **why a business problem exists**, finding the patterns hidden in the data, and building analytical solutions that make those problems easier to understand and act on.
+My focus is not just on producing reports or writing queries. I enjoy understanding **why a business problem exists**, finding the patterns in the data, and building analyses that make the problem easier to understand and act on.
 
-I work across the full analytical workflow   from data cleaning and SQL analysis to data modeling, interactive dashboards, and business-focused reporting.
+I work across the full analytical workflow: data cleaning and SQL analysis, data modeling, interactive dashboards and reporting.
 
-Currently, I am expanding from traditional BI into **cloud analytics with Google BigQuery and dbt**, while continuing to strengthen my SQL, Power BI, and analytical problem-solving skills.
+I recently completed a data analyst internship at **Avacasa**, a proptech company, where I ran a district-level market study and presented it to the founder. My projects use **Google BigQuery and dbt** for data pipelines and **Power BI** for dashboards.
 
 ---
 
@@ -69,14 +69,14 @@ Currently, I am expanding from traditional BI into **cloud analytics with Google
 
 <div align="center">
 
-| 🔎 Area                   | What I work on                                                                       |
-| :------------------------ | :----------------------------------------------------------------------------------- |
-| **Data Analysis**         | Exploring datasets, identifying patterns, trends, anomalies and business drivers     |
-| **SQL & Data Modeling**   | Complex queries, CTEs, window functions, relational modeling and analytical datasets |
-| **Business Intelligence** | Power BI dashboards, KPIs, reporting systems and interactive data storytelling       |
-| **Python Analytics**      | Data cleaning, transformation, exploration and visualization                         |
-| **Cloud Analytics**       | BigQuery and dbt for scalable analytical workflows                                   |
-| **Problem Solving**       | Starting with the business problem and working backward toward the data solution     |
+| 🔎 Area                   | What I work on                                                                         |
+| :------------------------ | :------------------------------------------------------------------------------------- |
+| **Data Analysis**         | Exploring datasets, funnel and segment analysis, trends, and what drives the numbers   |
+| **SQL & Data Modeling**   | Queries with CTEs and window functions, star-schema modeling and analysis-ready tables |
+| **Business Intelligence** | Power BI dashboards, DAX measures, KPIs and reports                                    |
+| **Python Analytics**      | Data cleaning, validation, statistics (medians, regression) and visualization          |
+| **Data Pipelines**        | BigQuery and dbt: layered models from raw tables to facts and dimensions               |
+| **Problem Solving**       | Starting with the business problem and working backward toward the data solution       |
 
 </div>
 
@@ -90,31 +90,33 @@ Currently, I am expanding from traditional BI into **cloud analytics with Google
 
 **`analytics & bi`**
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)
-![Looker Studio](https://img.shields.io/badge/Looker%20Studio-4285F4?style=flat-square\&logo=googleanalytics\&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square\&logo=tableau\&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square\&logo=microsoftexcel\&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
 
 **`languages & analysis`**
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=postgresql\&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square\&logo=pandas\&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square\&logo=numpy\&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=flat-square\&logo=matplotlib\&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=flat-square&logo=matplotlib&logoColor=black)
 
 **`databases`**
 
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square\&logo=microsoftsqlserver\&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square\&logo=mysql\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)
-![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square\&logo=googlebigquery\&logoColor=white)
+![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
+![BigQuery](https://img.shields.io/badge/BigQuery-4285F4?style=flat-square&logo=googlebigquery&logoColor=white)
 
 **`analytics engineering & tools`**
 
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square\&logo=dbt\&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square\&logo=github\&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**`familiar with`**
+
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
 </div>
 
@@ -127,13 +129,13 @@ Currently, I am expanding from traditional BI into **cloud analytics with Google
 
 <div align="center">
 
-| 🚀 Project                                                        | 💡 Description                                                                                                                                   | 🛠 Stack                         |
-| :---------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------------------------------------------- | :------------------------------- |
-| **Quick-Commerce Operations Command Center**                      | Cloud analytics project analyzing delivery SLAs, fulfilment-stage bottlenecks, operational factors, and store-level performance                  | `BigQuery` `dbt` `SQL` `Power BI` |
-| **Intelligent Business Analytics & Funnel Optimization Platform** | End-to-end analytics solution focused on understanding funnel performance, identifying bottlenecks and supporting data-driven business decisions | `SQL` `Power BI` `Python`         |
-| **BMTC Transit Gap Analysis**                                     | Analytics project examining public transit coverage and identifying service gaps to support better transport planning                            | `Python` `SQL` `Power BI`         |
-| **Explainable AI Anomaly Detection**                              | Analytical project focused on detecting unusual patterns while keeping model outputs understandable and actionable                               | `Python` `Pandas` `scikit-learn` |
-| **T20 Cricket Analytics**                                         | Data-driven cricket analysis exploring player, team and match performance through statistical insights and visualization                         | `Python` `Pandas` `Power BI`     |
+| 🚀 Project                                                                                                                              | 💡 Description                                                                                                                                  | 🛠 Stack                                      |
+| :-------------------------------------------------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------- | :-------------------------------------------- |
+| **[Quick Commerce Operations Command Center](https://github.com/build-by-Ayush/End-to-End-Q-Commerce-Operations-Platform)**            | 21 dbt models on BigQuery turn 10 raw tables (11M+ rows) into a star schema, with a 4-page Power BI dashboard on delivery SLAs and bottlenecks | `BigQuery` `dbt` `SQL` `Power BI`             |
+| **[E-Commerce Funnel & Profitability Analytics](https://github.com/build-by-Ayush/Intelligent-Business-Analytics-and-Funnel-Optimization-Platform)** | Live 4-page Streamlit app on 5 linked tables covering funnel conversion, profit and returns · [Live demo](https://build-by-ayush-intelligent-business-analytics-and-fu-app-ndnyxy.streamlit.app/) | `Python` `Streamlit` `Pandas` `Plotly`        |
+| **BMTC Transit Accessibility & Service Gap Analysis**                                                                                   | Matches 4,655 bus stops to routes and flags 413 where nearby population ranks far above service, with a 2-page Power BI dashboard               | `Python` `GeoPandas` `Power BI` `DAX`         |
+| **Anomaly Monitoring Dashboard (simulated data)**                                                                                       | Flags and classifies anomalies in simulated machine data using rolling statistics, Z-scores and rule-based labels                                | `Python` `Pandas` `Streamlit`                 |
+| **T20 Cricket Analytics**                                                                                                               | Data-driven cricket analysis exploring player, team and match performance through statistical insights and visualization                        | `Python` `Pandas` `Power BI`                  |
 
 </div>
 
@@ -141,20 +143,18 @@ Currently, I am expanding from traditional BI into **cloud analytics with Google
 
 ---
 
-<!-- ─── CURRENTLY WORKING ON ─── -->
+<!-- ─── EXPERIENCE ─── -->
 
-### `> currently --working-on`
+### `> cat experience.txt`
 
-**Data Analyst Intern — Avacasa**
+**Data Analyst Intern — Avacasa** · Oct–Dec 2026
 
-I am currently working on a location deep-dive study of the Bengaluru South-West market for a proptech startup.
+I ran a district-level market study for a proptech company:
 
-My current focus:
-
-* collecting property-market data from multiple sources
-* preparing and organizing source data for analysis
-
-The current stage is focused on data collection and preparation for the later stages of the study.
+* combined five listing streams with land rates, weather, groundwater, Google Trends and YouTube data
+* designed a Python pipeline to clean, validate and place listings by point-in-polygon matching
+* analyzed price drivers with medians, 95% intervals and log-linear regression
+* delivered a report, dashboard and map, presented to the founder
 
 ---
 
@@ -164,7 +164,8 @@ The current stage is focused on data collection and preparation for the later st
 
 * 🏅 **Microsoft Certified: Power BI Data Analyst Associate (PL-300)** — Microsoft · 2026
 * 🏅 **dbt Fundamentals** — dbt Labs · 2026
-* 🏅 **The Complete SQL Bootcamp** — Udemy · 2025
+* 🏅 **SQL (Advanced) Certificate** — HackerRank · 2025
+* 🏅 **Data Analytics Internship Program (16 weeks)** — Swizosoft · 2026
 
 ---
 
@@ -202,11 +203,11 @@ The current stage is focused on data collection and preparation for the later st
 
 ### `> let's connect`
 
-I am interested in opportunities involving **Data Analytics, Business Intelligence and Analytics Engineering**.
+I am looking for entry-level opportunities in **Data Analytics, Business Intelligence and Analytics Engineering**.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge\&logo=vercel\&logoColor=2DD4BF)](https://data-analytics-portfolio-gamma.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge\&logo=linkedin\&logoColor=2DD4BF)](https://linkedin.com/in/ayush-srivastava-26a5b525b)
-[![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge\&logo=gmail\&logoColor=2DD4BF)](mailto:ayush.srivastava20704@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-161b22?style=for-the-badge&logo=vercel&logoColor=2DD4BF)](https://data-analytics-portfolio-gamma.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin&logoColor=2DD4BF)](https://linkedin.com/in/ayush-srivastava-26a5b525b)
+[![Email](https://img.shields.io/badge/Email-161b22?style=for-the-badge&logo=gmail&logoColor=2DD4BF)](mailto:ayush.srivastava20704@gmail.com)
 
 <br/>
 
